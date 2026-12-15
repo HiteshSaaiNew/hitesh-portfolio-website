@@ -239,16 +239,16 @@ document.querySelector('#app').innerHTML = `
           ${research
             .map(
               (r) => `
-            <article class="paper rise" data-exhibit="${r.exhibit}">
+            <article class="paper rise" data-exhibit="${r.exhibit || 'none'}">
               <p class="paper-meta">${r.type}, ${r.venue} · ${r.date}</p>
-              <h3><a ${external(r.url)}>${r.title}</a></h3>
+              <h3>${r.url ? `<a ${external(r.url)}>${r.title}</a>` : r.title}</h3>
               <p>${r.summary}</p>
               ${r.figure ? `<div class="paper-figure">${picture(r.figure)}</div>` : ''}
-              <p class="paper-links">
+              ${r.url ? `<p class="paper-links">
                 <a ${external(r.url)}>${r.linkLabel || `Read the ${r.type.toLowerCase()}`} ${arrow}</a>
                 ${r.code ? `<a ${external(r.code)}>Code ${arrow}</a>` : ''}
-              </p>
-              ${inline(r.exhibit)}
+              </p>` : ''}
+              ${r.exhibit ? inline(r.exhibit) : ''}
             </article>`,
             )
             .join('')}

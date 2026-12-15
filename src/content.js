@@ -14,6 +14,7 @@ export const site = {
   resumeUrl: '#', // PLACEHOLDER — drop the PDF in /public and set e.g. '/resume.pdf'
   // The first screen's proof column: level, scope and checkable results.
   proof: [
+    { lead: 'Senior SWE, Applied AI/ML', rest: 'Cisco · 2026–present', href: '#experience' },
     { lead: 'Principal AI Engineer', rest: 'Oracle · 2026', exhibit: 'oracle', href: '#experience' },
     { lead: 'Senior ML Engineer', rest: 'Expedia Group · 2022–2026', exhibit: 'bookings', href: '#experience' },
     { lead: '2× throughput', rest: 'on a 70B-parameter LLM', exhibit: 'throughput', href: '#experience' },
@@ -31,7 +32,7 @@ export const about = {
   heading: 'I turn ambitious AI ideas into systems that hold up in production.',
   paragraphs: [
     "For more than eight years I've built machine learning across travel, insurance and cloud infrastructure, owning the whole lifecycle: framing the problem, building the data and training pipelines, serving models at scale, and keeping them healthy once they're live.",
-    'At Expedia I led ML engineering for flight and lodging search, where ranking and recommendation models lifted bookings by 4% and 2%. I doubled the throughput of a 70B-parameter LLM, built a multimodal AI travel assistant, and cut $250K a year in compute. At Oracle I led GPU-scale LLM serving and built an agentic AI platform that spots data-center risks and finds their root causes.',
+    'At Expedia I led ML engineering for flight and lodging search, where ranking and recommendation models lifted bookings by 4% and 2%. I doubled the throughput of a 70B-parameter LLM, built a multimodal AI travel assistant, and cut $250K a year in compute. At Oracle I led GPU-scale LLM serving and built an agentic AI platform that spots data-center risks and finds their root causes. Now at Cisco, I lead development of an autonomous agentic AI platform powering internal and customer-facing agents.',
     'I can go deep on GPU profiling and KV caches, then step back to design the platform, lead the team, and tie the work to a number the business cares about.',
   ],
 }
@@ -63,6 +64,18 @@ export const projects = [
 ]
 
 export const experience = [
+  {
+    role: 'Senior Software Engineer, Applied AI/ML',
+    company: 'Cisco',
+    location: 'Austin, TX',
+    period: 'Nov 2026–Present',
+    highlights: [
+      "Leading development of Cisco's autonomous agentic AI platform, delivering internal agents for employees and customer-facing agents in Cisco Networking and Collaboration products.",
+      'Designing agent orchestration and inference architecture (multi-agent coordination, RAG and context management, model serving) for latency, cost and reliability at enterprise scale.',
+      'Applying SRE principles to AI systems with agent evaluation, monitoring and safety guardrails that take agentic workflows from prototype to production.',
+    ],
+    stack: ['LangGraph', 'Langfuse', 'vLLM', 'SGLang', 'Ray Serve', 'Kubernetes', 'Go', 'Kafka'],
+  },
   {
     role: 'Principal AI Engineer',
     company: 'Oracle',
@@ -115,6 +128,14 @@ export const experience = [
 ]
 
 export const research = [
+  {
+    type: 'Patent',
+    venue: 'Submitted, patent pending',
+    date: 'Dec 2026',
+    title: 'HITL Classifier Using AI Agent Episode Memory Brain',
+    summary:
+      'A human-in-the-loop classifier that lets AI agents resolve problems by drawing on an episode memory graph of how past issues were solved.',
+  },
   {
     type: 'Paper',
     venue: 'arXiv · cs.CV',
@@ -276,5 +297,5 @@ export const skills = [
     group: 'ML Platform & Data',
     items: ['MLflow', 'Kubernetes', 'Docker', 'Spark', 'Kafka', 'Airflow', 'Databricks', 'AWS'],
   },
-  { group: 'Languages', items: ['Python', 'Java', 'Scala', 'TypeScript', 'SQL'] },
+  { group: 'Languages', items: ['Python', 'Go', 'C++', 'Java', 'Scala', 'TypeScript', 'SQL'] },
 ]
