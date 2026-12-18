@@ -8,7 +8,7 @@ export const site = {
   location: 'Austin, TX',
   tagline: 'Nothing shipped by accident.',
   intro:
-    'I take AI from prototype to production: LLMs that run twice as fast, agents that diagnose real incidents, and ranking models that move bookings at millions of requests an hour.',
+    'I take AI from prototype to production: end-to-end ML pipelines from data to deployment, fine-tuned models trained for the task, LLMs that run twice as fast, agents that diagnose real incidents, and ranking models that move bookings at millions of requests an hour.',
   status: 'Open to full-time Staff / Principal AI/ML roles',
   email: 'hiteshsaaimananchery@gmail.com',
   resumeUrl: '#', // PLACEHOLDER — drop the PDF in /public and set e.g. '/resume.pdf'
